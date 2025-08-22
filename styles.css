@@ -1,0 +1,98 @@
+* {
+     box-sizing: border-box;
+     padding: 0;
+     margin: 0;
+}
+
+body {
+    padding: 0;
+    margin: 5rem;
+    background-color: #A4CCEC;
+    border: 0.2rem solid #ffffff;
+    box-shadow: 0.1rem 0.1rem;
+}
+
+.window ::before {
+    position: relative;
+    content: "kernel panic";
+    font-size: 1rem;
+     font-family: sans-serif;
+     color: #ffffff;
+     display: block;
+     background: linear-gradient(to right, #0E256B,#ADCCF0);
+     padding: 0.3rem 2rem;
+     font-weight: bold;
+}   
+
+.border {
+    position: relative;
+    display: block;
+    background-color: rgb(176, 176, 176);
+    padding: 0rem 0rem 3rem 0rem;
+}
+
+.window ::after {
+    position: relative;
+    font-family: sans-serif;
+    display: block;
+    background-color: rgb(176, 176, 176);
+    content: "Please shut down your computer, and go for a walk.";
+    width: ;
+    margin: 1rem 4rem 4rem 5rem;
+    font-size: 1rem;
+}
+
+
+.window img {
+    position: absolute;
+    top: 8rem;
+    left: 8rem;
+}
+
+button {
+    position: absolute;
+    top: 12rem;
+    right: 20%;
+    padding: 0.5rem 1rem;
+    background-color: rgb(176, 176, 176);
+    color: #000000;
+    border: 1px solid #ffffff;
+    box-shadow: 0.1rem 0.1rem;
+    cursor: pointer;
+}
+
+
+/* Small devices (portrait tablets and large phones, 600px to 768px) */
+@media only screen and (min-width: 601px) and (max-width: 768px) {
+    
+    }
+  /* CSS rules for small screens */
+ 
+/* Medium devices (landscape tablets, 768px to 992px) */
+@media only screen and (min-width: 769px) and (max-width: 992px) {
+  /* CSS rules for medium screens */
+
+}
+ 
+/* Large devices (laptops/desktops, 992px to 1200px) */
+@media only screen and (min-width: 993px) and (max-width: 1200px) {
+    .window ::before {
+        font-size: 1.2rem;
+    }
+    .window ::after {
+          font-size: 1.2rem;
+    }
+    }
+      
+  /* CSS rules for large screens */
+ 
+/* Extra large devices (large desktops, 1200px and up) */
+@media only screen and (min-width: 1201px) {
+     .window ::before {
+        font-size: 1.4rem;
+    }
+    .window ::after {
+          font-size: 1.4rem;
+    }
+  /* CSS rules for extra large screens */
+}
